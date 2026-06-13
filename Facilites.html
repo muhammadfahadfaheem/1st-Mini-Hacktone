@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facilities</title>
+<link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+/* body {  font-family: Arial; color: white; } */
+body { background: #862929; color: white; font-family: Arial, sans-serif; }
+
+#logo img { display: flex; height: 100px; width: 100px; border: 2px solid black; border-radius: 50%; margin: 10px;  margin-right: 20px;}
+
+       .navbar{
+    /* background: linear-gradient(to right, #000000, #1a1a1a, #333333) ; */
+    background: #c0c0c0;
+    /* color: white; */
+} 
+
+.nav-link{
+    /* color: #ffffff ; */
+    color: navy;
+    margin: 10px 20px;
+    font-weight: bold;
+    
+}
+
+
+.nav-link:hover{
+    color: #c0c0c0 ;
+    border-bottom: 4px solid green ;
+}
+/* .nav-item #nii{
+  color: white;
+} */
+
+
+.facility-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.facility-section h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #FF3300;
+  margin-bottom: 50px;
+}
+
+/* FLEXBOX MAGIC - 3 per row */
+.facility-boxes {
+  display: flex;
+  flex-wrap: wrap; /* Mobile pe khud neeche chale jaye ge */
+  gap: 25px;
+  justify-content: center;
+}
+
+.box {
+  flex: 1 1 300px; /* 300px min, jagah ho to bara */
+  max-width: 350px;
+  background: #1A1A1A;
+  border: 2px solid #333;
+  border-radius: 15px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.box:hover {
+  border-color: #FF3300;
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(255,51,0,0.2);
+}
+
+.icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.box h3 {
+  color: #FF3300;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.box p {
+  color: #AAA;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* 1st sec css  */
+.facilities-v2 {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.facilities-v2 h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  font-weight: bold;
+  color: #dabbbb;
+}
+
+.facility-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.facility-row {
+  display: flex;
+  gap: 25px;
+  background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #ff4500;
+  transition: all 0.3s ease;
+}
+
+.facility-row:hover {
+  border-left-color: #000;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transform: translateX(5px);
+}
+
+.facility-icon {
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.facility-text h3 {
+  margin-bottom: 8px;
+  color: #222;
+  font-size: 1.4rem;
+}
+
+.facility-text p {
+  color: #555;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .facility-row {
+    flex-direction: column;
+    text-align: center;
+  }
+  .facility-icon { font-size: 2rem; }
+  .facilities-v2 h2 { font-size: 2rem; }
+}
+
+
+
+/* 2nd step  */
+
+
+/* Common Heading */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: #ff3300;
+  margin: 60px 0 30px;
+}
+
+/* ===== SECTION 2: Card Gallery - 4 per row ===== */
+.gallery-1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 0 20px 60px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.gallery-1 .card {
+  flex: 1 1 300px;
+  max-width: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #333;
+  transition: 0.3s;
+}
+
+.gallery-1 .card:hover {
+  border-color: #ff3300;
+  transform: translateY(-8px);
+}
+
+.gallery-1 .card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.gallery-1 .card h3 {
+  padding: 15px;
+  text-align: center;
+  font-size: 18px;
+}
+
+
+/* ===== SECTION 3: Circle Gallery - 6 per row ===== */
+.gallery-3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 0 20px 80px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.gallery-3 .circle-box {
+  flex: 0 1 140px;
+  text-align: center;
+}
+
+.gallery-3 .circle-box img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #333;
+  transition: 0.4s;
+}
+
+.gallery-3 .circle-box:hover img {
+  border-color: #ff3300;
+  transform: scale(1.1);
+}
+
+.gallery-3 .circle-box p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .facility-section h1 { font-size: 28px; }
+  .box { flex: 1 1 100%; max-width: 400px; }
+  .section-title { font-size: 26px; margin: 40px 0 20px; }
+  .gallery-1 .card { flex: 1 1 100%; max-width: 400px; }
+  .gallery-2 .banner { flex: 1 1 100%; }
+  .gallery-3 .circle-box { flex: 0 1 100px; }
+  .gallery-3 .circle-box img { width: 100px; height: 100px; }
+}
+
+</style>
+</head>
+<body>
+
+    
+
+     <!-- header -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div id="logo"><img src="gym-removebg.png" alt="Logo"></div>
+    <H1><b style="color: black;">IRON PULSE</b></H1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto">
+        <!-- me-auto mb-2 mb-lg-0 -->
+     
+        <!-- PAGES START MENU -->
+     
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="HOME.HTML"  style="color: navy; ">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About </a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="Facilites.html">Facilities </a>
+        </li>
+
+               <li class="nav-item">
+          <a class="nav-link" href="Course.html">Course</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="Schedule.html">Schedule</a>
+        </li>
+ 
+ 
+               <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+ 
+        </div>
+</nav>
+
+
+
+
+<section class="facility-section">
+  <h1>Our Premium Facilities</h1>
+  
+  <div class="facility-boxes">
+    
+    <div class="box">
+      <div class="icon">🏋️</div>
+      <h3>Modern Equipment</h3>
+      <p>Imported machines from USA & Germany. All muscle groups coverage with safety.</p>
+    </div>
+    
+    <div class="box">
+      <div class="icon">❄️</div>
+      <h3>Fully Air Conditioned</h3>
+      <p>24/7 AC environment. Workout in comfort even during peak summer days.</p>
+    </div>
+    
+    <div class="box">
+      <div class="icon">🚿</div>
+      <h3>Locker & Shower</h3>
+      <p>Clean locker rooms with hot water showers. Towel service available daily.</p>
+    </div>
+    
+    <div class="box">
+      <div class="icon">🎵</div>
+      <h3>Music System</h3>
+      <p>High quality sound system with motivational playlists to boost energy.</p>
+    </div>
+    
+    <div class="box">
+      <div class="icon">📶</div>
+      <h3>Free WiFi</h3>
+      <p>High speed internet. Track workout, music streaming or work while training.</p>
+    </div>
+    
+    <div class="box">
+      <div class="icon">🥤</div>
+      <h3>Protein Bar</h3>
+      <p>On-site supplement shop. Protein shakes, energy drinks & healthy snacks.</p>
+    </div>
+    
+  </div>
+</section>
+
+<!-- sec 1st of 1st  -->
+  
+<section class="facilities-v2">
+  <h2>Gym Facilities</h2>
+  
+  <div class="facility-list">
+    
+    <div class="facility-row">
+      <div class="facility-icon">🏋️</div>
+      <div class="facility-text">
+        <h3>Strength Training Area</h3>
+        <p>Professional weight machines, free weights, squat racks aur benches. 
+        Beginners se advanced lifters tak sab ke liye equipment available.</p>
+      </div>
+    </div>
+
+    <div class="facility-row">
+      <div class="facility-icon">🏃</div>
+      <div class="facility-text">
+        <h3>Cardio Zone</h3>
+        <p>Treadmills, stationary bikes, ellipticals aur rowers. AC environment mein 
+        fat burn aur stamina building ke liye perfect space.</p>
+      </div>
+    </div>
+
+    <div class="facility-row">
+      <div class="facility-icon">🧘</div>
+      <div class="facility-text">
+        <h3>Yoga & Group Classes</h3>
+        <p>Separate studio for yoga, Zumba, HIIT classes. Certified instructors 
+        rozana different sessions conduct karte hain.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== SECTION 2: Card Gallery ===== -->
+<h2 class="section-title">Gym Equipment Gallery</h2>
+<div class="gallery-1">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&h=400&fit=crop" alt="Dumbbells">
+    <h3>Free Weights Area</h3>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920" alt="Machines">
+    <h3>Machine Section</h3>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=600&h=400&fit=crop" alt="Cardio">
+    <h3>Cardio Machines</h3>
+  </div>
+</div>
+
+
+<!-- SECTION 3: Circle Gallery -->
+<h2 class="section-title">Workout Categories</h2>
+<div class="gallery-3">
+  <div class="circle-box">
+    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=300&h=300&fit=crop" alt="Chest">
+    <p>Chest Workout</p>
+  </div>
+  <div class="circle-box">
+    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=300&h=300&fit=crop" alt="Back">
+    <p>Back Workout</p>
+  </div>
+  <div class="circle-box">
+    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=300&h=300&fit=crop" alt="Legs">
+    <p>Leg Day</p>
+  </div>
+  <div class="circle-box">
+    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=300&h=300&fit=crop" alt="Abs">
+    <p>ABS Training</p>
+  </div>
+  <div class="circle-box">
+    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=300&h=300&fit=crop" alt="Cardio">
+    <p>Cardio</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+   <b > IRON PULSE GYM PROJECT BY SAYALANI MASS IT PROGRAM (WMA)  BATCH -III STUDENTS  AT JAPS SMIT CAMPUS GHOTKI </b>
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>IRON_PULSE
+          </h6>
+          <p>
+            Welcome to Iron Pulse Gym, where your fitness journey transforms into a lifestyle. Fuel your passion, push your limits, 
+            and build the strongest version of yourself with our elite equipment and expert community.
+           </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Products
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Cardio machines</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Free weights</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset"> Strength Stations</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Dumbbells</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> Pakistan Sindh Sukkur</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            ironpulse@gmail.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 92 344 4545231</p>
+          <p><i class="fas fa-print me-3"></i> + 92 344 4545334</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="HOME.HTML">ironpulse.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

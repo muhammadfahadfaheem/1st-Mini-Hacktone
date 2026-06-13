@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRON PULSE</title>
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+     <!-- <link rel="stylesheet" href="IRON_PULSE.css"> -->
+
+     <style>
+
+body{
+
+  background-color: #0f172a;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+      #logo img { display: flex; height: 100px; width: 100px; border: 2px solid black; border-radius: 50%; margin: 10px;  margin-right: 20px;}
+}
+       .navbar{
+    /* background: linear-gradient(to right, #000000, #1a1a1a, #333333) ; */
+    /* background: #c0c0c0; */
+    /* color: white; */
+} 
+
+.nav-link{
+    /* color: #ffffff ; */
+    color: navy;
+    margin: 10px 20px;
+    font-weight: bold;
+    
+}
+
+
+.nav-link:hover{
+    color: #c0c0c0 ;
+    border-bottom: 4px solid green ;
+}
+/* .nav-item #nii{
+  color: white;
+} */
+
+
+/* 2nd section hero start  */
+       
+        /* 2. Hero Section Styling */
+        .hero-section {
+            position: relative;
+            height: 100vh; 
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #ffffff;
+            
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1920') no-repeat center center/cover;
+            overflow: hidden;
+        }
+
+        /* 3. Text Container */
+        .hero-content {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        /* 4. Heading Styling & Animation */
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: #ff3e3e; 
+            
+           
+            animation: fadeInDown 1.2s ease-out forwards;
+        }
+
+        /* 5. Paragraph Styling & Animation */
+        .hero-content p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            color: #f4f4f4;
+            opacity: 0;
+
+            
+            animation: fadeInUp 1.2s ease-out 0.5s forwards;
+        }
+
+        /* 6.  Call-to-Button */
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 35px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #ff3e3e;
+            text-decoration: none;
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            opacity: 0;
+            animation: fadeInUp 1.2s ease-out 1s forwards;
+        }
+
+        /* Button Hover Effect */
+        .cta-btn:hover {
+            background-color: #ffffff;
+            
+            /* background-color: #ff3e3e; */
+            color: #111111;
+            transform: scale(1.05);
+        }
+
+        /* 7. Keyframes for Animations */
+        /* Heading ka animation */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Paragraph or Button  */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+ 
+/* 2nd class section */
+
+.classtwo { width: 98%; 
+    margin: 30px  auto ;
+    display: flex;
+    align-items: center; 
+    justify-content: space-evenly; 
+    text-align: center;
+    background: #c0c0c0;
+    border-radius: 10px;
+  }
+
+.content{ width: 50% ; animation: bottomslide  1.5s ease ;}
+h1{ font-size: 48px; margin-bottom: 15px; }
+p{ font-size: 22px; line-height:  1.7 ;}
+
+@keyframes bottomslide {
+  from{ opacity: 0; transform: translateY(100px) ; }
+  to  { opacity: 1; transform: translateX(0);}
+}
+
+/* 3rd sec  */
+
+.image-scroller{
+  width: 100%;
+  overflow: hidden;
+  background: #2a3e5e;
+  padding: 20px 0;
+  /* border-radius: 10px; */
+  margin: 10px 0;
+}
+
+.scroller-track{
+  display: flex; gap: 20px; animation: scrollLeft 15s linear infinite;
+}
+
+.scroller-track img {
+
+  height: 250px;  width: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid #00b4d8;
+  transition: 0.4s;
+}
+
+.scroller-track img:hover{
+  transform: scale(1.08);
+  border-color: #90e0ef;
+  box-shadow: 0 10px 25px rgba(0, 180, 216, 0.4);
+}
+
+/* right to left animated  */
+@keyframes scrollLeft { 
+  0%{
+    transform: translateX(0);
+  }
+  100%{
+    transform: translateX(-50%);
+  }
+  
+}
+
+/* 4th sec  */
+
+.box-container{
+
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.box {
+
+  /* background: linear-gradient(135deg, #1a2e4e, #2a3e5e); */
+  padding: 25px; width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.4s;
+  border: 2px solid transparent;
+  margin: 30px 10px ;
+
+}
+.box:hover{
+  transform: translateY(-10px);
+  border: 2px solid #00b4d8;
+  box-shadow: 0 15px 35px rgba(0, 180, 216, 0.3);
+}
+
+
+.box h3 { color: #00b4db; margin-bottom:10px ; font-weight: bold; }
+.box p  { color: aliceblue; }
+
+
+/* 5th portion  */
+
+.gym-services { padding: 60px 20px; max-width: 1100px; margin: auto; }
+.gym-services h2 { color: #90e0ef; text-align: center; margin-bottom: 40px; font-size: 2.5rem; }
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+.service-box {
+  flex: 1 1 250px;
+  max-width: 260px;
+  background: #f8f9fa;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+.service-box:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.service-box h3 { margin-bottom: 10px; color: #ff4500; }
+
+
+/* 6th portion */
+
+
+.gym-info {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.gym-info h2 {
+  color: #ff3e3e;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.info-boxes {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.info-box {
+  flex: 1 1 300px;
+  max-width: 330px;
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+  border-left: 4px solid #ff4500;
+  transition: 0.3s;
+}
+
+.info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.info-box h3 {
+  color: #ff4500;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.info-box p {
+  color: #555;
+  line-height: 1.7;
+}
+
+
+/* Mobile Responsive preiview */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .hero-content p { font-size: 1rem; }
+            .content h1{ font-size: 2.5rem;}
+            .content p{ font-size: 1rem; font-weight: bold;}
+            .scroller-track img { height: 150px; width: 220px;}
+            .scroller-track { animation: scrollLeft 12s linear infinite;}
+        }
+
+
+   /* @media (max-width: 600px)
+    {
+        .container1{
+            flex-direction: column;
+
+            margin: 50px;
+            width: 90%;
+            
+        }
+    } */
+
+ 
+
+</style>
+
+</head>
+<body>
+
+
+     <!-- header -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div id="logo"><img src="gym-removebg.png" alt="Logo"></div>
+    <H1><b>IRON PULSE</b></H1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto">
+        <!-- me-auto mb-2 mb-lg-0 -->
+     
+        <!-- PAGES START MENU -->
+     
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="HOME.HTML"  style="color: navy; ">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Facilites.html">Facilities </a>
+        </li>
+
+               <li class="nav-item">
+          <a class="nav-link" href="Course.html">Course</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Schedule.html">Schedule</a>
+        </li>
+ 
+               <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+ 
+        </div>
+</nav>
+
+
+
+<!-- SECTION HOME  -->
+
+
+    <!-- Main Hero Section -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <!-- Main Heading -->
+            <h1>Iron Pulse Gym</h1>
+            
+            <!-- Paragraph -->
+            <p>Welcome to Iron Pulse Gym, where your fitness journey transforms into a lifestyle. Fuel your passion, push your limits, and build the strongest version of yourself with our elite equipment and expert community.</p>
+            
+            <!-- Modern Button -->
+            <a href="#" class="cta-btn">Join The Pulse</a>
+        </div>
+    </header>
+
+<!-- 2ND CLASS IN HOME PAGE  -->
+<div class="image-scroller">
+  <div class="scroller-track">
+
+    <!-- 12images scroll group  -->
+
+    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Bodybuilder Biceps Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Male Athlete Fitness Training" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Dumbbell Row Gym" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?q=80&w=600&h=600&fit=crop&auto=format" alt="Muscular Young Man Six Pack Abs" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Lifting Barbell Heavy Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Bodybuilder Biceps Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Powerlifting Deadlift" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&h=600&fit=crop&auto=format" alt="Bodybuilder Muscular Chest Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Athlete Stretching Gym" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Doing Shoulder Press" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1594882645126-14020914d58d?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Man Cardio Running Training" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Guy Posing in Gym Fitness Center" class="your-custom-css-class">
+
+
+<!-- 2nd loop images  -->
+
+    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Bodybuilder Biceps Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Male Athlete Fitness Training" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Dumbbell Row Gym" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?q=80&w=600&h=600&fit=crop&auto=format" alt="Muscular Young Man Six Pack Abs" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Lifting Barbell Heavy Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Bodybuilder Biceps Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Powerlifting Deadlift" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&h=600&fit=crop&auto=format" alt="Bodybuilder Muscular Chest Workout" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Athlete Stretching Gym" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Boy Doing Shoulder Press" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1594882645126-14020914d58d?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Man Cardio Running Training" class="your-custom-css-class">
+
+<img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?q=80&w=600&h=600&fit=crop&auto=format" alt="Young Guy Posing in Gym Fitness Center" class="your-custom-css-class">
+
+
+
+</div>
+<!-- 4th Portion  -->
+
+<div class="box-container">
+  <div class="box">
+   <h1>🏋️‍♂️</h1>
+<h3>HEAVY LIFTERS</h3>
+<p>Push your limits.</p>
+  </div>
+
+  <div class="box">
+    <h1>💪</h1>
+<h3>MUSCLE BUILDING</h3>
+<p>Build ultimate strength.</p>
+  </div>
+
+  <div class="box">
+    <h1>🤸‍♀️</h1>
+<h3>WARMUP SESSION</h3>
+<p>Improve body posture.</p>
+  </div>
+</div>
+
+<!-- 5th portion  -->
+
+<section class="gym-services">
+  <h2>Why Choose Us</h2>
+  <div class="services-grid">
+    <div class="service-box">
+      <h3>💪 Modern Equipment</h3>
+      <p>Latest machines for strength and cardio training</p>
+    </div>
+    <div class="service-box">
+      <h3>🏋️ Expert Trainers</h3>
+      <p>Certified coaches to guide your fitness journey</p>
+    </div>
+    <div class="service-box">
+      <h3>⏰ Flexible Timing</h3>
+      <p>Open 6 AM to 10 PM for your convenience</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- 6th portion  -->
+
+
+<section class="gym-info">
+  <h2>Why Choose FitZone Gym</h2>
+  
+  <div class="info-boxes">
+    
+    <div class="info-box">
+      <h3>Modern Equipment</h3>
+      <p>Hamare gym mein latest cardio aur strength training machines hain. 
+      Har level ke liye alag equipment available hai, beginner se le kar pro tak.</p>
+    </div>
+
+    <div class="info-box">
+      <h3>Expert Trainers</h3>
+      <p>Certified trainers har member ko personal guidance dete hain. 
+      Workout plan, diet plan aur proper form sab sikhaya jata hai.</p>
+    </div>
+
+    <div class="info-box">
+      <h3>Clean & Safe</h3>
+      <p>Gym rozana sanitize hota hai. AC environment, clean washrooms, 
+      aur safe workout space har member ke liye ensure kiya jata hai.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+        
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+   <b > IRON PULSE GYM PROJECT BY SAYALANI MASS IT PROGRAM (WMA)  BATCH -III STUDENTS  AT JAPS SMIT CAMPUS GHOTKI </b>
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>IRON_PULSE
+          </h6>
+          <p>
+            Welcome to Iron Pulse Gym, where your fitness journey transforms into a lifestyle. Fuel your passion, push your limits, 
+            and build the strongest version of yourself with our elite equipment and expert community.
+           </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Products
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Cardio machines</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Free weights</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset"> Strength Stations</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Dumbbells</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> Pakistan Sindh Sukkur</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            ironpulse@gmail.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 92 344 4545231</p>
+          <p><i class="fas fa-print me-3"></i> + 92 344 4545334</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="IRON_PULSE.HTML">ironpulse.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Schedule</title>
+     <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+   
+   
+
+
+
+      #logo img { display: flex; height: 100px; width: 100px; border: 2px solid black; border-radius: 50%; margin: 10px;  margin-right: 20px;}
+
+       .navbar{
+    /* background: linear-gradient(to right, #000000, #1a1a1a, #333333) ; */
+    background: #c0c0c0;
+    /* color: white; */
+} 
+
+.nav-link{
+    /* color: #ffffff ; */
+    color: navy;
+    margin: 10px 20px;
+    font-weight: bold;
+    
+}
+
+
+.nav-link:hover{
+    color: #c0c0c0 ;
+    border-bottom: 4px solid green ;
+}
+/* .nav-item #nii{
+  color: white;
+} */
+
+
+        body {
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20pc:
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            
+        }
+        .container{
+            margin: 50px ;
+            margin-bottom: 50px;
+            justify-content: center 20px;
+            text-align: center 20px;
+            justify-self: center;
+            
+            
+
+
+        }
+
+
+
+
+        /* Table styling */
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            max-width: 900px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden; /* Border-radius ko smooth karne ke liye */
+        }
+
+        /* Table Header (TH) styling */
+        th {
+            background-color: #4CAF50; /* Dark Green Color */
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 15px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Table Data (TD) styling */
+        td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+            color: #333;
+            font-size: 15px;
+        }
+
+        /* Time waale column ko thoda alag look dene ke liye */
+        td:first-child {
+            background-color: #f9f9f9;
+            font-weight: bold;
+            color: #555;
+            border-right: 2px solid #4CAF50;
+        }
+
+        /* Alternate rows ko color karne ke liye (Zebra Striping) */
+        tr:nth-child(even) {
+            background-color: #f2f9f2;
+        }
+
+        /* Hover effect - jab mouse table row par jaye */
+        tr:hover {
+            background-color: #e8f5e9;
+            transition: background-color 0.3s ease;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+    
+     <!-- header -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <div id="logo"><img src="gym-removebg.png" alt="Logo"></div>
+    <H1><b>IRON PULSE</b></H1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto">
+        <!-- me-auto mb-2 mb-lg-0 -->
+     
+        <!-- PAGES START MENU -->
+     
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="HOME.HTML"  style="color: navy; ">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="About.html">About </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Facilites.html">Facilities </a>
+        </li>
+
+               <li class="nav-item">
+          <a class="nav-link" href="Course.html">Course</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Schedule.html">Schedule</a>
+        </li>
+ 
+               <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+ 
+        </div>
+</nav>
+
+
+
+<section>
+
+    
+
+    <div class="container">
+
+    <table border="2" cellpadding="10" cellspacing="0">
+        <!-- Table Header (Days Name) -->
+        <tr bgcolor="#f2f2f2">
+            <th>TIME</th>
+            <th>MONDAY</th>
+            <th>TUESDAY</th>
+            <th>WEDNESDAY</th>
+            <th>THURSDAY</th>
+            <th>FRIDAY</th>
+            <th>SATURDAY</th>
+            <th>SUNDAY</th>
+        </tr>
+
+        
+        <!-- Row 1 -->
+        <tr>
+            <td><b>09:00 AM - 11:00 AM</b></td>
+            <td>Cardio Training</td>
+            <td>Strength Training</td>
+            <td>Cardio Training</td>
+            <td>Strength Training</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+
+        </tr>
+        
+        <!-- Row 2 -->
+        <tr>
+            <td><b>11:00 AM - 01:00 PM</b></td>
+            <td>Yoga & Flexibility</td>
+            <td>Rest / Break</td>
+            <td>Yoga & Flexibility</td>
+            <td>Rest / Break</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+        </tr>
+
+        <!-- Row 3 -->
+        <tr>
+            <td><b>04:00 PM - 06:00 PM</b></td>
+            <td>Boxing / MMA</td>
+            <td>Weight Lifting</td>
+            <td>Boxing / MMA</td>
+            <td>Weight Lifting</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+            <td>OFF/REST</td>
+        </tr>
+        
+    </table>
+        
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="text-center text-lg-start bg-body-tertiary text-muted">
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+   <b > IRON PULSE GYM PROJECT BY SAYALANI MASS IT PROGRAM (WMA)  BATCH -III STUDENTS  AT JAPS SMIT CAMPUS GHOTKI </b>
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>IRON_PULSE
+          </h6>
+          <p>
+            Welcome to Iron Pulse Gym, where your fitness journey transforms into a lifestyle. Fuel your passion, push your limits, 
+            and build the strongest version of yourself with our elite equipment and expert community.
+           </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Products
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Cardio machines</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Free weights</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset"> Strength Stations</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Dumbbells</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> Pakistan Sindh Sukkur</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            ironpulse@gmail.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 92 344 4545231</p>
+          <p><i class="fas fa-print me-3"></i> + 92 344 4545334</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="IRON_PULSE.HTML">ironpulse.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
